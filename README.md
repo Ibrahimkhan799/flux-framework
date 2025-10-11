@@ -4,8 +4,8 @@
  Write components as plain functions, compose UI with tagged template literals, and get **fast, fine-grained updates** with a minimal API.
 
  ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
- ![npm](https://img.shields.io/npm/v/@Ibrahimkhan/flux)
- ![Bundle Size](https://img.shields.io/bundlephobia/minzip/@Ibrahimkhan/flux)
+ ![npm](https://img.shields.io/npm/v/%40ibrahimkhan%2Fflux)
+ ![Bundle Size](https://img.shields.io/bundlephobia/minzip/%40ibrahimkhan%2Fflux)
 
 ---
 

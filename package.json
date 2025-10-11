@@ -1,6 +1,6 @@
 {
   "name": "@ibrahimkhan/flux",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "description": "⚡ A tiny reactive web UI framework with no JSX and no virtual DOM.",
   "main": "dist/flux.js",
   "module": "dist/flux.esm.js",
