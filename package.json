@@ -1,12 +1,12 @@
 {
-  "name": "@ibrahimkhan/flux-framework",
+  "name": "@ibrahimkhan/flux",
   "version": "0.0.1",
   "description": "⚡ A tiny reactive web UI framework with no JSX and no virtual DOM.",
-  "main": "dist/flux-framework.js",
+  "main": "dist/flux.js",
   "module": "dist/flux.esm.js",
-  "browser": "dist/flux-framework.js",
+  "browser": "dist/flux.js",
   "type": "module",
-  "types": "dist/flux-framework.d.ts",
+  "types": "dist/flux.d.ts",
   "files": [
     "dist",
     "README.md"
@@ -23,16 +23,16 @@
   ],
   "author": "Muhammad Ibrahim Tariq",
   "license": "MIT",
-  "homepage": "https://github.com/Ibrahimkhan799/flux-framework",
+  "homepage": "https://github.com/Ibrahimkhan799/flux",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Ibrahimkhan799/flux-framework.git"
+    "url": "git+https://github.com/Ibrahimkhan799/flux.git"
   },
   "bugs": {
-    "url": "https://github.com/Ibrahimkhan799/flux-framework/issues"
+    "url": "https://github.com/Ibrahimkhan799/flux/issues"
   },
   "scripts": {
-    "build": "esbuild src/flux-framework.esm.js --bundle --format=esm --outfile=dist/flux-framework.esm.js --minify && esbuild src/flux-framework.js --bundle --format=iife --global-name=Flux --outfile=dist/flux-framework.js --minify",
+    "build": "esbuild src/flux.esm.js --bundle --format=esm --outfile=dist/flux.esm.js --minify && esbuild src/flux.js --bundle --format=iife --global-name=Flux --outfile=dist/flux.js --minify",
     "prepare": "npm run build"
   },
   "devDependencies": {

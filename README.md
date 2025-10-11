@@ -1,11 +1,11 @@
-# ⚡ Flux Framework
+# ⚡ Flux
 
  A tiny, reactive web UI framework with **no JSX** and **no virtual DOM**.
  Write components as plain functions, compose UI with tagged template literals, and get **fast, fine-grained updates** with a minimal API.
 
  ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
- ![npm](https://img.shields.io/npm/v/flux-framework)
- ![Bundle Size](https://img.shields.io/bundlephobia/minzip/flux-framework)
+ ![npm](https://img.shields.io/npm/v/@Ibrahimkhan/flux)
+ ![Bundle Size](https://img.shields.io/bundlephobia/minzip/@Ibrahimkhan/flux)
 
 ---
 
@@ -24,13 +24,13 @@
 
 ### Via NPM (recommended)
 ```bash
-npm install flux-framework
+npm install @Ibrahimkhan/flux
 ````
 
 Then import in your app:
 
 ```js
-import { html, mount, useState } from "flux-framework";
+import { html, mount, useState } from "@Ibrahimkhan/flux";
 ```
 
 ### Via CDN
@@ -39,7 +39,7 @@ Use Flux directly in the browser with no build tools:
 
 ```html
 <script type="module">
-  import { html, mount, useState } from "https://cdn.jsdelivr.net/npm/flux-framework/dist/flux.esm.js";
+  import { html, mount, useState } from "https://cdn.jsdelivr.net/npm/@Ibrahimkhan/flux/dist/flux.esm.js";
 </script>
 ```
 
@@ -300,24 +300,16 @@ Flux ships with **`flux.d.ts`**, offering:
 ## 🧱 Project Structure
 
 ```bash
-flux-framework/
+flux/
 ├─ dist/
-│  ├─ flux-framework.js
-│  ├─ flux-framework.esm.js
+│  ├─ flux.js
+│  ├─ flux.esm.js
 │  └─ flux.d.ts
 ├─ src/
-│  ├─ flux-framework.js
-│  ├─ flux-framework.esm.js
+│  ├─ flux.js
+│  ├─ flux.esm.js
 ├─ package.json
 └─ README.md
-```
-
-### Build & Dev
-
-```bash
-npm install
-npm run dev
-npm run build
 ```
 
 ---
