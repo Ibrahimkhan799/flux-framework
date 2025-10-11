@@ -269,18 +269,6 @@ Flux ships with **`flux.d.ts`**, offering:
 * Full IntelliSense for all core APIs
 * Strongly typed `useState`, `useEffect`, etc.
 * JSX/TSX support for editors
-* `FunctionalComponent<P>` and `PropsWithChildren<P>` helpers
-
-Example:
-
-```tsx
-import { html, useState, FunctionalComponent } from "flux-framework";
-
-const Counter: FunctionalComponent = () => {
-  const [count, setCount] = useState(0);
-  return html`<button ${on('click', () => setCount(c => c + 1))}>${count}</button>`;
-};
-```
 
 ---
 
@@ -314,14 +302,12 @@ const Counter: FunctionalComponent = () => {
 ```bash
 flux-framework/
 ├─ dist/
-│  ├─ flux.js
-│  ├─ flux.esm.js
+│  ├─ flux-framework.js
+│  ├─ flux-framework.esm.js
 │  └─ flux.d.ts
 ├─ src/
-│  ├─ core/
-│  ├─ hooks/
-│  ├─ router/
-│  └─ index.js
+│  ├─ flux-framework.js
+│  ├─ flux-framework.esm.js
 ├─ package.json
 └─ README.md
 ```
