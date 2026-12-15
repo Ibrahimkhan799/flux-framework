@@ -2,11 +2,23 @@
   "name": "@ibrahimkhan/flux",
   "version": "1.0.0",
   "description": "⚡ A tiny reactive web UI framework with no JSX and no virtual DOM.",
-  "main": "dist/flux.js",
-  "module": "dist/flux.esm.js",
-  "browser": "dist/flux.js",
   "type": "module",
+  "main": "dist/flux.cjs",
+  "module": "dist/flux.esm.js",
   "types": "dist/flux.d.ts",
+  "unpkg": "dist/flux.js",
+  "jsdelivr": "dist/flux.js",
+  "exports": {
+    ".": {
+      "types": "./dist/flux.d.ts",
+      "import": "./dist/flux.esm.js",
+      "require": "./dist/flux.cjs",
+      "default": "./dist/flux.esm.js"
+    },
+    "./dist/*": "./dist/*",
+    "./package.json": "./package.json"
+  },
+  "sideEffects": false,
   "files": [
     "dist",
     "README.md"
@@ -23,20 +35,25 @@
   ],
   "author": "Muhammad Ibrahim Tariq",
   "license": "MIT",
-  "homepage": "https://github.com/Ibrahimkhan799/flux",
+  "homepage": "https://github.com/Ibrahimkhan799/flux-framework#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Ibrahimkhan799/flux.git"
+    "url": "git+https://github.com/Ibrahimkhan799/flux-framework.git"
   },
   "bugs": {
-    "url": "https://github.com/Ibrahimkhan799/flux/issues"
+    "url": "https://github.com/Ibrahimkhan799/flux-framework/issues"
   },
   "scripts": {
-    "build": "esbuild src/flux.esm.js --bundle --format=esm --outfile=dist/flux.esm.js --minify && esbuild src/flux.js --bundle --format=iife --global-name=Flux --outfile=dist/flux.js --minify",
+    "build": "npm run build:esm && npm run build:cjs && npm run build:iife",
+    "build:esm": "esbuild src/flux.js --bundle --format=esm --minify --outfile=dist/flux.esm.js",
+    "build:cjs": "esbuild src/flux.js --bundle --format=cjs --minify --outfile=dist/flux.cjs",
+    "build:iife": "esbuild src/flux.js --bundle --format=iife --global-name=Flux --minify --outfile=dist/flux.js",
+    "test": "npm run build && node --test test/*.test.js",
     "prepare": "npm run build"
   },
   "devDependencies": {
-    "esbuild": "^0.25.10"
+    "esbuild": "^0.25.10",
+    "jsdom": "^24.1.3"
   },
   "publishConfig": {
     "access": "public"
